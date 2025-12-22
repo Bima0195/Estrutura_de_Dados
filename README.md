@@ -1,4 +1,4 @@
-# Estrutura_de_Dadose 💻 - Prof. Betoti 👨‍🏫
+# Estrutura_de_Dadose 💻 - Prof. Eduardo 👨‍🏫
 
 Bem-vindo ao meu repositório do curso de Estrutura de Dados da FATEC SJC! 📚💻
 
